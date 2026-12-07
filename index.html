@@ -1,1 +1,224 @@
-index.html
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b16">
+  <meta name="description" content="SOCIAL BOOST - Creator Community Platform">
+  <title>SOCIAL BOOST | Creator Community</title>
+  <link rel="stylesheet" href="frontend/style.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">S</div>
+        <div>
+          <h2>SOCIAL BOOST</h2>
+          <span>CREATOR COMMUNITY</span>
+        </div>
+      </div>
+
+      <div class="menu-label">MAIN MENU</div>
+
+      <nav class="navigation">
+        <a href="#dashboard" class="nav-link active">
+          <span>▦</span> Dashboard
+        </a>
+        <a href="#explore" class="nav-link">
+          <span>◎</span> Explore Creators
+        </a>
+        <a href="#tasks" class="nav-link">
+          <span>✦</span> Community Tasks
+        </a>
+        <a href="#wallet" class="nav-link">
+          <span>◈</span> My Wallet
+        </a>
+        <a href="#leaderboard" class="nav-link">
+          <span>♛</span> Leaderboard
+        </a>
+      </nav>
+
+      <div class="menu-label">ACCOUNT</div>
+
+      <nav class="navigation">
+        <a href="#accounts" class="nav-link">
+          <span>◎</span> Social Accounts
+        </a>
+        <a href="#referral" class="nav-link">
+          <span>♧</span> Invite Friends
+        </a>
+        <a href="#settings" class="nav-link">
+          <span>⚙</span> Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="online-indicator"></div>
+        Community Online
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <div class="page-heading">
+          <span>CREATOR PLATFORM</span>
+          <h1>Dashboard</h1>
+        </div>
+
+        <div class="user-area">
+          <button class="notification">♧</button>
+          <div class="avatar">SB</div>
+        </div>
+      </header>
+
+      <section class="welcome-section" id="dashboard">
+        <div>
+          <span class="eyebrow">WELCOME TO SOCIAL BOOST</span>
+          <h2>Grow Together.<br><span>Rise Together.</span></h2>
+          <p>Bangun komunitas kreator dan kembangkan konten bersama.</p>
+        </div>
+        <div class="welcome-decoration">✦</div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <span>Total Points</span>
+          <strong id="total-points">0</strong>
+          <small>Community reward points</small>
+        </div>
+
+        <div class="stat-card">
+          <span>Community Tasks</span>
+          <strong id="total-tasks">0</strong>
+          <small>Available activities</small>
+        </div>
+
+        <div class="stat-card">
+          <span>My Social Accounts</span>
+          <strong id="total-accounts">0</strong>
+          <small>Connected profiles</small>
+        </div>
+
+        <div class="stat-card">
+          <span>Community Rank</span>
+          <strong id="my-rank">-</strong>
+          <small>Creator leaderboard</small>
+        </div>
+      </section>
+
+      <section class="content-section" id="accounts">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">YOUR SOCIAL MEDIA</span>
+            <h3>Social Accounts</h3>
+          </div>
+        </div>
+
+        <div class="platform-grid">
+          <div class="platform-card">
+            <span class="platform-icon">♪</span>
+            <h4>TikTok</h4>
+            <p>Connect creator profile</p>
+            <span class="platform-status">Not connected</span>
+          </div>
+
+          <div class="platform-card">
+            <span class="platform-icon">▶</span>
+            <h4>YouTube</h4>
+            <p>Connect creator channel</p>
+            <span class="platform-status">Not connected</span>
+          </div>
+
+          <div class="platform-card">
+            <span class="platform-icon">◎</span>
+            <h4>Instagram</h4>
+            <p>Connect creator profile</p>
+            <span class="platform-status">Not connected</span>
+          </div>
+
+          <div class="platform-card">
+            <span class="platform-icon">f</span>
+            <h4>Facebook</h4>
+            <p>Connect creator page</p>
+            <span class="platform-status">Not connected</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="explore">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">DISCOVER COMMUNITY</span>
+            <h3>Explore Creators</h3>
+          </div>
+          <button class="secondary-button" id="explore-button">
+            Explore →
+          </button>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">◎</div>
+          <h4>Discover New Creators</h4>
+          <p>Temukan kreator dan konten menarik dari komunitas.</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="tasks">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">COMMUNITY ACTIVITIES</span>
+            <h3>Community Tasks</h3>
+          </div>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">✦</div>
+          <h4>No Activities Yet</h4>
+          <p>Aktivitas komunitas akan tersedia setelah sistem diaktifkan.</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="wallet">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">REWARD CENTER</span>
+            <h3>My Wallet</h3>
+          </div>
+        </div>
+        <div class="wallet-card">
+          <span>YOUR COMMUNITY POINTS</span>
+          <h2>0 <small>PTS</small></h2>
+          <p>Saldo poin contoh. Belum terhubung ke database.</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="leaderboard">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">TOP COMMUNITY MEMBERS</span>
+            <h3>Leaderboard</h3>
+          </div>
+        </div>
+        <div class="empty-state">
+          <h4>Leaderboard Coming Soon</h4>
+          <p>Peringkat akan tampil setelah pengguna terdaftar.</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <strong>SOCIAL BOOST</strong>
+        <span>Real People. Real Community. Real Growth.</span>
+        <small>© 2026 SOCIAL BOOST</small>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="frontend/app.js"></script>
+</body>
+</html>
